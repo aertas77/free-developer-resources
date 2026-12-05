@@ -69,6 +69,7 @@ It makes it easier for new people to find this repository.
 
 | Resource | Description |
 | :--- | :--- |
+| [Fonsora Data Catalog](https://fonsora.net/agents/) | Search public datasets and query open observations over HTTP without an API key. |
 | [JSON Placeholder](https://jsonplaceholder.typicode.com/) | Free fake API for testing and prototyping. |
 | [Open Trivia Database](https://opentdb.com/) | Free to use, user-contributed trivia question database. 4,102 verified questions. |
 | [OpenWeather](https://openweathermap.org/guide) | Weather data in a fast and easy-to-use way |
